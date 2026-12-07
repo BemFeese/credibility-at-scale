@@ -1,0 +1,15 @@
+[Unit]
+Description=Credibility at Scale nightly backup
+Documentation=file:///srv/credibility-at-scale/docs/STAGE-9-DEPLOYMENT.md
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/credibility-at-scale
+ExecStart=/usr/bin/docker compose -f deploy/docker-compose.yml --profile tools run --rm backup
+TimeoutStartSec=1h
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

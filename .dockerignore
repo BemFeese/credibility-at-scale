@@ -1,0 +1,25 @@
+# Keep the container build context to what the Next.js build and the
+# migration image actually need. Runtime data and local secrets never enter an
+# image layer.
+.git
+.gitignore
+.next
+node_modules
+storage
+docs
+prototype
+design
+assets
+coverage
+test-results
+playwright-report
+
+.env
+.env.*
+!.env.example
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
