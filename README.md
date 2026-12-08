@@ -14,6 +14,18 @@ The preview uses an in-memory database, blocks `/admin` and does not send real
 email. The production site has not launched, and the site stays `noindex` until
 the author approves launch.
 
+## Screenshots
+
+| Desktop | |
+| --- | --- |
+| ![Home page](docs/screenshots/home.jpg) | ![Book page with synopsis and chapter outline](docs/screenshots/book.jpg) |
+| ![Author page with photograph and biography](docs/screenshots/author.jpg) | ![Insights and media page](docs/screenshots/insights.jpg) |
+| ![Buy and contact page with three purchase routes](docs/screenshots/buy-contact.jpg) | ![Home page at mobile width](docs/screenshots/home-mobile.jpg) |
+
+| Mobile — Book | Mobile — Author |
+| --- | --- |
+| ![Book page at mobile width](docs/screenshots/book-mobile.jpg) | ![Author page at mobile width](docs/screenshots/author-mobile.jpg) |
+
 ## What is in the site
 
 **Public pages**
